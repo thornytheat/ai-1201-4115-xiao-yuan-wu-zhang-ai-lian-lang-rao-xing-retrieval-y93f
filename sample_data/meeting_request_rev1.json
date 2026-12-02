@@ -1,0 +1,28 @@
+{
+  "sheet_id": "meeting-sheet-20261201-library-pinned-rev1",
+  "request_id": "meeting-request-20261201-01-pinned",
+  "at": 1796100000,
+  "revision": 1,
+  "campus": "main",
+  "requested_by": "campus-access-duty-01",
+  "policy": {
+    "selection": "distance-first"
+  },
+  "travelers": [
+    {
+      "id": "teacher-chen",
+      "name": "陈老师",
+      "role": "wheelchair-teacher",
+      "origin": "dorm",
+      "depart_at": 1796102400
+    },
+    {
+      "id": "student-lin",
+      "name": "林同学",
+      "role": "wheelchair-student",
+      "origin": "teach",
+      "depart_at": 1796103000
+    }
+  ],
+  "candidate_entrances": ["east", "west", "south"]
+}

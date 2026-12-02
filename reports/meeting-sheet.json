@@ -1,0 +1,740 @@
+{
+  "state": "meeting-signed",
+  "sheet_id": "meeting-sheet-20261201-library",
+  "request_id": "meeting-request-20261201-01",
+  "issued_at": 1796100000,
+  "campus": "main",
+  "requested_by": "campus-access-duty-01",
+  "policy": {
+    "selection": "distance-first",
+    "policies": [
+      "distance-first",
+      "balanced",
+      "wait-first"
+    ]
+  },
+  "catalog": {
+    "release": 2,
+    "live_release": 2,
+    "pinned_revision": null,
+    "snapshot_scope": "single-edition-for-every-traveler-leg",
+    "guides_share_release": true,
+    "mixed_old_new_directory": false
+  },
+  "travelers": [
+    {
+      "id": "teacher-chen",
+      "name": "陈老师",
+      "role": "wheelchair-teacher",
+      "origin": "dorm",
+      "depart_at": 1796102400
+    },
+    {
+      "id": "student-lin",
+      "name": "林同学",
+      "role": "wheelchair-student",
+      "origin": "teach",
+      "depart_at": 1796103000
+    }
+  ],
+  "candidates": [
+    {
+      "entrance_id": "east",
+      "entrance_name": "图书馆东门（近门）",
+      "stay_windows": [
+        [
+          1796102880,
+          1796104200
+        ]
+      ],
+      "stay_note": "东门无障碍等候区许可停留时段 13:28:00-13:50:00，左闭右开；先到者全程须在该时段内等候。",
+      "status": "eligible",
+      "rejection_code": null,
+      "rejection_detail": null,
+      "blocking_travelers": [],
+      "reasons": {},
+      "pairing_count": 2,
+      "compliant_pairing_count": 1,
+      "fastest_pair": {
+        "pair_key": "m-dorm-east-near|m-teach-east-near",
+        "metrics": {
+          "arrivals_by_traveler": {
+            "teacher-chen": 1796102520,
+            "student-lin": 1796103150
+          },
+          "first_traveler_id": "teacher-chen",
+          "first_arrival_at": 1796102520,
+          "last_traveler_id": "student-lin",
+          "last_arrival_at": 1796103150,
+          "wait_seconds": 630,
+          "total_distance_m": 270.0,
+          "total_solo_seconds": 270,
+          "max_solo_seconds": 150,
+          "pair_key": "m-dorm-east-near|m-teach-east-near"
+        },
+        "wait_window": null,
+        "wait_covered": false,
+        "failure_code": "wait-before-stay-window",
+        "routes_by_traveler": {
+          "teacher-chen": {
+            "route_key": "m-dorm-east-near",
+            "route_title": "dorm → east",
+            "distance_m": 120.0,
+            "depart_at": 1796102400,
+            "arrival_at": 1796102520,
+            "solo_seconds": 120,
+            "max_slope_pct": 3.0,
+            "min_width_cm": 120,
+            "priority_score": -150.2667,
+            "crossing_duration_seconds": 212.667,
+            "rules_revision": 2,
+            "observation_evidence": [
+              {
+                "release": 1,
+                "batch": "readings-m1",
+                "as_of": 1796099700
+              }
+            ],
+            "safety_checks": [
+              "verified-route"
+            ],
+            "row_revisions": [
+              1
+            ],
+            "segments": [
+              {
+                "segment_id": "m-dorm-east-near",
+                "segment_name": "会合演练 · 宿舍→东门 近侧无障碍坡道",
+                "from_node": "dorm",
+                "to_node": "east",
+                "meters": 120,
+                "from_at": 1796102400,
+                "to_at": 1796102520,
+                "duration_seconds": 120,
+                "slope_pct": 3.0,
+                "slope_grade_pct": 4.0,
+                "clear_cm": 120,
+                "surface_width_cm": 150.0,
+                "two_way": false,
+                "effective_revision": 1
+              }
+            ]
+          },
+          "student-lin": {
+            "route_key": "m-teach-east-near",
+            "route_title": "teach → east",
+            "distance_m": 150.0,
+            "depart_at": 1796103000,
+            "arrival_at": 1796103150,
+            "solo_seconds": 150,
+            "max_slope_pct": 3.2,
+            "min_width_cm": 120,
+            "priority_score": -186.7667,
+            "crossing_duration_seconds": 271.667,
+            "rules_revision": 2,
+            "observation_evidence": [
+              {
+                "release": 1,
+                "batch": "readings-m2",
+                "as_of": 1796099880
+              }
+            ],
+            "safety_checks": [
+              "verified-route"
+            ],
+            "row_revisions": [
+              1
+            ],
+            "segments": [
+              {
+                "segment_id": "m-teach-east-near",
+                "segment_name": "会合演练 · 教学楼→东门 林荫连廊",
+                "from_node": "teach",
+                "to_node": "east",
+                "meters": 150,
+                "from_at": 1796103000,
+                "to_at": 1796103150,
+                "duration_seconds": 150,
+                "slope_pct": 3.2,
+                "slope_grade_pct": 4.5,
+                "clear_cm": 120,
+                "surface_width_cm": 155.0,
+                "two_way": false,
+                "effective_revision": 1
+              }
+            ]
+          }
+        }
+      },
+      "best_pair": {
+        "pair_key": "m-dorm-east-loop|m-teach-east-near",
+        "metrics": {
+          "arrivals_by_traveler": {
+            "teacher-chen": 1796102880,
+            "student-lin": 1796103150
+          },
+          "first_traveler_id": "teacher-chen",
+          "first_arrival_at": 1796102880,
+          "last_traveler_id": "student-lin",
+          "last_arrival_at": 1796103150,
+          "wait_seconds": 270,
+          "total_distance_m": 630.0,
+          "total_solo_seconds": 630,
+          "max_solo_seconds": 480,
+          "pair_key": "m-dorm-east-loop|m-teach-east-near"
+        },
+        "wait_window": [
+          1796102880,
+          1796104200
+        ],
+        "wait_covered": true,
+        "failure_code": null,
+        "routes_by_traveler": {
+          "teacher-chen": {
+            "route_key": "m-dorm-east-loop",
+            "route_title": "dorm → east",
+            "distance_m": 480.0,
+            "depart_at": 1796102400,
+            "arrival_at": 1796102880,
+            "solo_seconds": 480,
+            "max_slope_pct": 3.5,
+            "min_width_cm": 120,
+            "priority_score": -577.9667,
+            "crossing_duration_seconds": 874.667,
+            "rules_revision": 2,
+            "observation_evidence": [
+              {
+                "release": 2,
+                "batch": "readings-m9",
+                "as_of": 1796100120
+              }
+            ],
+            "safety_checks": [
+              "verified-route"
+            ],
+            "row_revisions": [
+              2
+            ],
+            "segments": [
+              {
+                "segment_id": "m-dorm-east-loop",
+                "segment_name": "会合演练 · 宿舍→东门 外环连廊（备用绕行）",
+                "from_node": "dorm",
+                "to_node": "east",
+                "meters": 480,
+                "from_at": 1796102400,
+                "to_at": 1796102880,
+                "duration_seconds": 480,
+                "slope_pct": 3.5,
+                "slope_grade_pct": 5.5,
+                "clear_cm": 120,
+                "surface_width_cm": 168.0,
+                "two_way": false,
+                "effective_revision": 2
+              }
+            ]
+          },
+          "student-lin": {
+            "route_key": "m-teach-east-near",
+            "route_title": "teach → east",
+            "distance_m": 150.0,
+            "depart_at": 1796103000,
+            "arrival_at": 1796103150,
+            "solo_seconds": 150,
+            "max_slope_pct": 3.2,
+            "min_width_cm": 120,
+            "priority_score": -186.7667,
+            "crossing_duration_seconds": 271.667,
+            "rules_revision": 2,
+            "observation_evidence": [
+              {
+                "release": 1,
+                "batch": "readings-m2",
+                "as_of": 1796099880
+              }
+            ],
+            "safety_checks": [
+              "verified-route"
+            ],
+            "row_revisions": [
+              1
+            ],
+            "segments": [
+              {
+                "segment_id": "m-teach-east-near",
+                "segment_name": "会合演练 · 教学楼→东门 林荫连廊",
+                "from_node": "teach",
+                "to_node": "east",
+                "meters": 150,
+                "from_at": 1796103000,
+                "to_at": 1796103150,
+                "duration_seconds": 150,
+                "slope_pct": 3.2,
+                "slope_grade_pct": 4.5,
+                "clear_cm": 120,
+                "surface_width_cm": 155.0,
+                "two_way": false,
+                "effective_revision": 1
+              }
+            ]
+          }
+        }
+      },
+      "rank_metrics": {
+        "arrivals_by_traveler": {
+          "teacher-chen": 1796102880,
+          "student-lin": 1796103150
+        },
+        "first_traveler_id": "teacher-chen",
+        "first_arrival_at": 1796102880,
+        "last_traveler_id": "student-lin",
+        "last_arrival_at": 1796103150,
+        "wait_seconds": 270,
+        "total_distance_m": 630.0,
+        "total_solo_seconds": 630,
+        "max_solo_seconds": 480,
+        "pair_key": "m-dorm-east-loop|m-teach-east-near"
+      }
+    },
+    {
+      "entrance_id": "west",
+      "entrance_name": "图书馆西门",
+      "stay_windows": [
+        [
+          1796102700,
+          1796104800
+        ]
+      ],
+      "stay_note": "西门无障碍等候区许可停留时段 13:25:00-14:00:00。",
+      "status": "rejected",
+      "rejection_code": "party-unreachable",
+      "rejection_detail": "至少一位师生没有任何通过无障碍与时段核验的路线，该入口不签",
+      "blocking_travelers": [
+        {
+          "traveler_id": "student-lin",
+          "error_code": "no-safe-route",
+          "reasons": {
+            "non-step-free-segment": 1
+          }
+        }
+      ],
+      "reasons": {
+        "non-step-free-segment": 2
+      },
+      "pairing_count": 0,
+      "compliant_pairing_count": 0,
+      "best_pair": null
+    },
+    {
+      "entrance_id": "south",
+      "entrance_name": "图书馆南门（远门）",
+      "stay_windows": [
+        [
+          1796102700,
+          1796104200
+        ]
+      ],
+      "stay_note": "南门无障碍等候区许可停留时段 13:25:00-13:50:00。",
+      "status": "eligible",
+      "rejection_code": null,
+      "rejection_detail": null,
+      "blocking_travelers": [],
+      "reasons": {},
+      "pairing_count": 1,
+      "compliant_pairing_count": 1,
+      "fastest_pair": {
+        "pair_key": "m-dorm-south-far|m-teach-south-far",
+        "metrics": {
+          "arrivals_by_traveler": {
+            "teacher-chen": 1796102760,
+            "student-lin": 1796103420
+          },
+          "first_traveler_id": "teacher-chen",
+          "first_arrival_at": 1796102760,
+          "last_traveler_id": "student-lin",
+          "last_arrival_at": 1796103420,
+          "wait_seconds": 660,
+          "total_distance_m": 780.0,
+          "total_solo_seconds": 780,
+          "max_solo_seconds": 420,
+          "pair_key": "m-dorm-south-far|m-teach-south-far"
+        },
+        "wait_window": [
+          1796102700,
+          1796104200
+        ],
+        "wait_covered": true,
+        "failure_code": null,
+        "routes_by_traveler": {
+          "teacher-chen": {
+            "route_key": "m-dorm-south-far",
+            "route_title": "dorm → south",
+            "distance_m": 360.0,
+            "depart_at": 1796102400,
+            "arrival_at": 1796102760,
+            "solo_seconds": 360,
+            "max_slope_pct": 3.6,
+            "min_width_cm": 120,
+            "priority_score": -440.3,
+            "crossing_duration_seconds": 695.0,
+            "rules_revision": 2,
+            "observation_evidence": [
+              {
+                "release": 1,
+                "batch": "readings-2",
+                "as_of": 1796099850
+              }
+            ],
+            "safety_checks": [
+              "verified-route"
+            ],
+            "row_revisions": [
+              1
+            ],
+            "segments": [
+              {
+                "segment_id": "m-dorm-south-far",
+                "segment_name": "会合演练 · 宿舍→南门 南区远轴连廊",
+                "from_node": "dorm",
+                "to_node": "south",
+                "meters": 360,
+                "from_at": 1796102400,
+                "to_at": 1796102760,
+                "duration_seconds": 360,
+                "slope_pct": 3.6,
+                "slope_grade_pct": 6.0,
+                "clear_cm": 120,
+                "surface_width_cm": 172.0,
+                "two_way": false,
+                "effective_revision": 1
+              }
+            ]
+          },
+          "student-lin": {
+            "route_key": "m-teach-south-far",
+            "route_title": "teach → south",
+            "distance_m": 420.0,
+            "depart_at": 1796103000,
+            "arrival_at": 1796103420,
+            "solo_seconds": 420,
+            "max_slope_pct": 3.8,
+            "min_width_cm": 120,
+            "priority_score": -514.6,
+            "crossing_duration_seconds": 832.0,
+            "rules_revision": 2,
+            "observation_evidence": [
+              {
+                "release": 1,
+                "batch": "readings-3",
+                "as_of": 1796099900
+              }
+            ],
+            "safety_checks": [
+              "verified-route"
+            ],
+            "row_revisions": [
+              1
+            ],
+            "segments": [
+              {
+                "segment_id": "m-teach-south-far",
+                "segment_name": "会合演练 · 教学楼→南门 南环走廊",
+                "from_node": "teach",
+                "to_node": "south",
+                "meters": 420,
+                "from_at": 1796103000,
+                "to_at": 1796103420,
+                "duration_seconds": 420,
+                "slope_pct": 3.8,
+                "slope_grade_pct": 6.5,
+                "clear_cm": 120,
+                "surface_width_cm": 180.0,
+                "two_way": false,
+                "effective_revision": 1
+              }
+            ]
+          }
+        }
+      },
+      "best_pair": {
+        "pair_key": "m-dorm-south-far|m-teach-south-far",
+        "metrics": {
+          "arrivals_by_traveler": {
+            "teacher-chen": 1796102760,
+            "student-lin": 1796103420
+          },
+          "first_traveler_id": "teacher-chen",
+          "first_arrival_at": 1796102760,
+          "last_traveler_id": "student-lin",
+          "last_arrival_at": 1796103420,
+          "wait_seconds": 660,
+          "total_distance_m": 780.0,
+          "total_solo_seconds": 780,
+          "max_solo_seconds": 420,
+          "pair_key": "m-dorm-south-far|m-teach-south-far"
+        },
+        "wait_window": [
+          1796102700,
+          1796104200
+        ],
+        "wait_covered": true,
+        "failure_code": null,
+        "routes_by_traveler": {
+          "teacher-chen": {
+            "route_key": "m-dorm-south-far",
+            "route_title": "dorm → south",
+            "distance_m": 360.0,
+            "depart_at": 1796102400,
+            "arrival_at": 1796102760,
+            "solo_seconds": 360,
+            "max_slope_pct": 3.6,
+            "min_width_cm": 120,
+            "priority_score": -440.3,
+            "crossing_duration_seconds": 695.0,
+            "rules_revision": 2,
+            "observation_evidence": [
+              {
+                "release": 1,
+                "batch": "readings-2",
+                "as_of": 1796099850
+              }
+            ],
+            "safety_checks": [
+              "verified-route"
+            ],
+            "row_revisions": [
+              1
+            ],
+            "segments": [
+              {
+                "segment_id": "m-dorm-south-far",
+                "segment_name": "会合演练 · 宿舍→南门 南区远轴连廊",
+                "from_node": "dorm",
+                "to_node": "south",
+                "meters": 360,
+                "from_at": 1796102400,
+                "to_at": 1796102760,
+                "duration_seconds": 360,
+                "slope_pct": 3.6,
+                "slope_grade_pct": 6.0,
+                "clear_cm": 120,
+                "surface_width_cm": 172.0,
+                "two_way": false,
+                "effective_revision": 1
+              }
+            ]
+          },
+          "student-lin": {
+            "route_key": "m-teach-south-far",
+            "route_title": "teach → south",
+            "distance_m": 420.0,
+            "depart_at": 1796103000,
+            "arrival_at": 1796103420,
+            "solo_seconds": 420,
+            "max_slope_pct": 3.8,
+            "min_width_cm": 120,
+            "priority_score": -514.6,
+            "crossing_duration_seconds": 832.0,
+            "rules_revision": 2,
+            "observation_evidence": [
+              {
+                "release": 1,
+                "batch": "readings-3",
+                "as_of": 1796099900
+              }
+            ],
+            "safety_checks": [
+              "verified-route"
+            ],
+            "row_revisions": [
+              1
+            ],
+            "segments": [
+              {
+                "segment_id": "m-teach-south-far",
+                "segment_name": "会合演练 · 教学楼→南门 南环走廊",
+                "from_node": "teach",
+                "to_node": "south",
+                "meters": 420,
+                "from_at": 1796103000,
+                "to_at": 1796103420,
+                "duration_seconds": 420,
+                "slope_pct": 3.8,
+                "slope_grade_pct": 6.5,
+                "clear_cm": 120,
+                "surface_width_cm": 180.0,
+                "two_way": false,
+                "effective_revision": 1
+              }
+            ]
+          }
+        }
+      },
+      "rank_metrics": {
+        "arrivals_by_traveler": {
+          "teacher-chen": 1796102760,
+          "student-lin": 1796103420
+        },
+        "first_traveler_id": "teacher-chen",
+        "first_arrival_at": 1796102760,
+        "last_traveler_id": "student-lin",
+        "last_arrival_at": 1796103420,
+        "wait_seconds": 660,
+        "total_distance_m": 780.0,
+        "total_solo_seconds": 780,
+        "max_solo_seconds": 420,
+        "pair_key": "m-dorm-south-far|m-teach-south-far"
+      }
+    }
+  ],
+  "selected_entrance": "east",
+  "selected": {
+    "entrance_id": "east",
+    "entrance_name": "图书馆东门（近门）",
+    "stay_windows": [
+      [
+        1796102880,
+        1796104200
+      ]
+    ],
+    "wait": {
+      "first_traveler_id": "teacher-chen",
+      "first_arrival_at": 1796102880,
+      "last_traveler_id": "student-lin",
+      "last_arrival_at": 1796103150,
+      "wait_seconds": 270,
+      "covered_window": [
+        1796102880,
+        1796104200
+      ],
+      "covered": true,
+      "enter_together_at": 1796103150
+    },
+    "metrics": {
+      "arrivals_by_traveler": {
+        "teacher-chen": 1796102880,
+        "student-lin": 1796103150
+      },
+      "first_traveler_id": "teacher-chen",
+      "first_arrival_at": 1796102880,
+      "last_traveler_id": "student-lin",
+      "last_arrival_at": 1796103150,
+      "wait_seconds": 270,
+      "total_distance_m": 630.0,
+      "total_solo_seconds": 630,
+      "max_solo_seconds": 480,
+      "pair_key": "m-dorm-east-loop|m-teach-east-near"
+    },
+    "guides": [
+      {
+        "traveler_id": "teacher-chen",
+        "traveler_name": "陈老师",
+        "role": "wheelchair-teacher",
+        "origin": "dorm",
+        "route_key": "m-dorm-east-loop",
+        "route_title": "dorm → east",
+        "distance_m": 480.0,
+        "depart_at": 1796102400,
+        "arrival_at": 1796102880,
+        "solo_seconds": 480,
+        "max_slope_pct": 3.5,
+        "min_width_cm": 120,
+        "priority_score": -577.9667,
+        "crossing_duration_seconds": 874.667,
+        "rules_revision": 2,
+        "observation_evidence": [
+          {
+            "release": 2,
+            "batch": "readings-m9",
+            "as_of": 1796100120
+          }
+        ],
+        "safety_checks": [
+          "verified-route"
+        ],
+        "row_revisions": [
+          2
+        ],
+        "segments": [
+          {
+            "segment_id": "m-dorm-east-loop",
+            "segment_name": "会合演练 · 宿舍→东门 外环连廊（备用绕行）",
+            "from_node": "dorm",
+            "to_node": "east",
+            "meters": 480,
+            "from_at": 1796102400,
+            "to_at": 1796102880,
+            "duration_seconds": 480,
+            "slope_pct": 3.5,
+            "slope_grade_pct": 5.5,
+            "clear_cm": 120,
+            "surface_width_cm": 168.0,
+            "two_way": false,
+            "effective_revision": 2
+          }
+        ]
+      },
+      {
+        "traveler_id": "student-lin",
+        "traveler_name": "林同学",
+        "role": "wheelchair-student",
+        "origin": "teach",
+        "route_key": "m-teach-east-near",
+        "route_title": "teach → east",
+        "distance_m": 150.0,
+        "depart_at": 1796103000,
+        "arrival_at": 1796103150,
+        "solo_seconds": 150,
+        "max_slope_pct": 3.2,
+        "min_width_cm": 120,
+        "priority_score": -186.7667,
+        "crossing_duration_seconds": 271.667,
+        "rules_revision": 2,
+        "observation_evidence": [
+          {
+            "release": 1,
+            "batch": "readings-m2",
+            "as_of": 1796099880
+          }
+        ],
+        "safety_checks": [
+          "verified-route"
+        ],
+        "row_revisions": [
+          1
+        ],
+        "segments": [
+          {
+            "segment_id": "m-teach-east-near",
+            "segment_name": "会合演练 · 教学楼→东门 林荫连廊",
+            "from_node": "teach",
+            "to_node": "east",
+            "meters": 150,
+            "from_at": 1796103000,
+            "to_at": 1796103150,
+            "duration_seconds": 150,
+            "slope_pct": 3.2,
+            "slope_grade_pct": 4.5,
+            "clear_cm": 120,
+            "surface_width_cm": 155.0,
+            "two_way": false,
+            "effective_revision": 1
+          }
+        ]
+      }
+    ]
+  },
+  "policy_comparison": {
+    "distance-first": "east",
+    "balanced": "south",
+    "wait-first": "east"
+  },
+  "reasons": {
+    "non-step-free-segment": 3
+  },
+  "notes": [
+    "入口经安全可达与等候停留时段双重复验后由检索选定",
+    "两条指引取自同一发布版快照，路段行版本逐条列出"
+  ],
+  "receipt": "54b25cc774e8032477341019"
+}

@@ -9,6 +9,7 @@ from .ramp_constraints.service import screen_access_segments, visible_access_seg
 from .gate_windows.service import context_for_access_segments 
 from .safe_detours.service import order_leg_matches
 from .route_sheet.service import write_route_sheet
+from .meeting_sheet.service import issue_meeting_sheet
 
 TITLE = '校园无障碍连廊绕行检索'
 PACKAGE = 'stepfree_paths'
@@ -44,6 +45,9 @@ class AccessSegmentDesk:
             return write_route_sheet(leg_edition, leg_query, pool, leg_eligible_pool, contextual, selected)
 
         return self.leg_registry.decide(mobility_route_need, leg_request_body, evaluate_leg)
+
+    def meeting(self, meeting_request_body, actor):
+        return issue_meeting_sheet(self.leg_registry, meeting_request_body, actor)
 
 
 def check_leg_publication(leg_rules):

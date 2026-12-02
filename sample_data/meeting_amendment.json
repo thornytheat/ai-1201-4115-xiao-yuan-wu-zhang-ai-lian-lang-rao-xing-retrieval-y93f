@@ -1,0 +1,41 @@
+{
+  "base": 1,
+  "operation_id": "meeting-corridor-update-20261201-1242",
+  "upsert": [
+    {
+      "id": "m-dorm-east-loop",
+      "segment_name": "会合演练 · 宿舍→东门 外环连廊（备用绕行）",
+      "access_segment_group": "meeting-east-loop",
+      "access_segment_facets": ["meeting", "accessible", "wheelchair", "east-gate", "detour-corridor"],
+      "access_segment_terms": ["dorm", "east gate", "outer loop", "detour corridor", "宿舍 东门 外环连廊 绕行", "连廊更新批次readings-m9"],
+      "access_segment_publisher": "operations",
+      "access_segment_live_from": 1796013600,
+      "access_segment_live_until": 1796121600,
+      "area": "main",
+      "start": "dorm",
+      "end": "east",
+      "distance": 480,
+      "default_walk_m": 480,
+      "location": [40, 260],
+      "stairs": false,
+      "slope_pct": 3.5,
+      "slope_grade_pct": 5.5,
+      "clear_cm": 120,
+      "surface_width_cm": 168.0,
+      "crossing_lux": 91.5,
+      "signal_delay_seconds": 48.0,
+      "two_way": false,
+      "orientation_audited": true,
+      "segment_state": "open",
+      "ramp_surface": "stepfree_paths-satellite",
+      "facility_sector": "publisher-register",
+      "plan_detour_batch": "readings-m9",
+      "plan_detour_updated_at": 1796100120,
+      "windows": [[1796096400, 1796121600]],
+      "blackouts": []
+    }
+  ],
+  "settings": {
+    "meeting_update_notice": "2026-12-01 12:42:00 外环连廊观察批次更新为 readings-m9；进行中的会合检索必须整单锁定同一发布版，两条指引不得混用新旧目录。"
+  }
+}

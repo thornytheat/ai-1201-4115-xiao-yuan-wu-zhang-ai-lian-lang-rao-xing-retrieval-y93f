@@ -15,6 +15,7 @@
 | M5 门禁时段 | 门禁时段 | `/api/campus/route` | `src/stepfree_paths/gate_windows/contracts.py` `src/stepfree_paths/gate_windows/observations.py` `src/stepfree_paths/gate_windows/service.py` | `tests/test_gate_windows.py` |
 | M6 绕行优先级 | 绕行优先级 | `/api/campus/route` | `src/stepfree_paths/safe_detours/contracts.py` `src/stepfree_paths/safe_detours/selection.py` `src/stepfree_paths/safe_detours/service.py` | `tests/test_safe_detours.py` |
 | M7 通行路线单 | 通行路线单 | `/api/campus/route` | `src/stepfree_paths/route_sheet/contracts.py` `src/stepfree_paths/route_sheet/receipt.py` `src/stepfree_paths/route_sheet/service.py` | `tests/test_route_sheet.py` |
+| M8 双行人会合单 | 两位轮椅师生按各自出发地/时刻检索候选入口并签署会合单 | `/api/campus/meeting`、`python -m stepfree_paths meeting` | `src/stepfree_paths/meeting_sheet/contracts.py` `src/stepfree_paths/meeting_sheet/planner.py` `src/stepfree_paths/meeting_sheet/selection.py` `src/stepfree_paths/meeting_sheet/service.py` `src/stepfree_paths/meeting_sheet/report.py` | `tests/test_meeting_sheet.py` |
 
 ## 边界条件与证据
 
@@ -27,3 +28,6 @@
 | TRAP-42 | 观察数据发生在请求以后 | 未来记录抬高线上值 | 观测和接收时间同时对齐 | `src/stepfree_paths/gate_windows/observations.py` | `tests/test_gate_windows.py::TestOperationalSignals::test_invalid_source_clock_is_excluded` |
 | TRAP-32 | 无效排序数值 | NaN 破坏顺序和 JSON | 在排序前拦截非有限值 | `src/stepfree_paths/safe_detours/selection.py` | `tests/test_safe_detours.py::TestLiveSelection::test_irrelevant_numeric_outlier_does_not_propagate` |
 | TRAP-19 | 异常发布中的业务前置条件 | 按正常流程继续下发项目 | 输出领域兜底或对应经核验的备用估算 | `src/stepfree_paths/route_sheet/receipt.py` | `tests/test_route_sheet.py::TestIssuedResult::test_malformed_input_yields_an_auditable_fallback` |
+| MEET-SAFE | 候选入口对任一方不可安全到达 | 只按一方路线签署会合单 | 每位出行人独立跑 M2-M6，任一人无安全路线即否决该入口并记录原因 | `src/stepfree_paths/meeting_sheet/selection.py` | `tests/test_meeting_sheet.py::TestMeetingSelection::test_west_is_not_signed_when_one_party_cannot_safely_reach_it` |
+| MEET-WAIT | 先到者等候区间超出入口许可停留时段 | 只校验路段门禁、不校验入口停留 | 枚举路线组合，要求 `[早到, 晚到)` 完整落入左闭右开停留窗口；最快组合不合规时改配更长连廊 | `src/stepfree_paths/meeting_sheet/selection.py` | `tests/test_meeting_sheet.py::TestMeetingSelection::test_near_fast_pair_arrives_too_early_but_loop_pair_fits_wait_window` |
+| MEET-REV | 检索期间有人提交连廊更新 | 两条指引分别读取不同发布版 | 整单所有腿共用一次 `leg_snapshot(revision)`，输出 `guides_share_release` 与行版本对账 | `src/stepfree_paths/meeting_sheet/service.py` | `tests/test_meeting_sheet.py::TestRevisionConsistency::test_concurrent_update_never_mixes_old_and_new_directories` |

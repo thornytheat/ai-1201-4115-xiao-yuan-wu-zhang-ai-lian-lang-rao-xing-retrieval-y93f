@@ -9,6 +9,7 @@ from .portal import LEG_LOOKUP
 
 LEG_PUBLISH = '/api/releases'
 LEG_REVERT = '/api/rollbacks'
+MEETING_LOOKUP = '/api/campus/meeting'
 
 
 class Credentials:
@@ -46,7 +47,7 @@ class Credentials:
 
 
 def routes():
-    return dict(GET=['/healthz', '/routes'], POST=[LEG_LOOKUP, LEG_PUBLISH, LEG_REVERT])
+    return dict(GET=['/healthz', '/routes'], POST=[LEG_LOOKUP, MEETING_LOOKUP, LEG_PUBLISH, LEG_REVERT])
 
 
 def leg_payload(request):
@@ -101,7 +102,12 @@ def make_server(portal, host='127.0.0.1', port=0, credentials=None):
                     if path in mutations and not owner.administrator:
                         raise Rejected('operator-required', 'Publication changes require operator access', 403)
                     values = leg_payload(self)
-                    leg_result = portal.search(values, owner) if path == LEG_LOOKUP else mutations[path](values)
+                    if path == LEG_LOOKUP:
+                        leg_result = portal.search(values, owner)
+                    elif path == MEETING_LOOKUP:
+                        leg_result = portal.meeting(values, owner)
+                    else:
+                        leg_result = mutations[path](values)
                 else:
                     leg_result = portal.health() if path == '/healthz' else dict(routes=routes())
                 self._finish(200, leg_result)
